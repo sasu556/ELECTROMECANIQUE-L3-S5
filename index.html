@@ -118,27 +118,28 @@ const MODULES = [
   {id:'schema',code:'SCH',nameAr:'المخططات والأجهزة الكهربائية',nameFr:'Schémas et Appareillage',teacher:'M. LARBI',icon:'fa-diagram-project',color:'from-cyan-500 to-blue-700'},
   {id:'cm',code:'CM',nameAr:'الإنشاء الميكانيكي',nameFr:'Construction mécanique',teacher:'M. S. (S.5305)',icon:'fa-gears',color:'from-fuchsia-500 to-pink-600'},
   {id:'me',code:'ME',nameAr:'الآلات الكهربائية',nameFr:'Machines électriques',teacher:'M. KHEL OUI / M. BENNOUZA',icon:'fa-plug-circle-bolt',color:'from-blue-600 to-indigo-700'},
-  {id:'edp',code:'EDP',nameAr:'إلكترونيات القدرة',nameFr:'Électronique de puissance',teacher:'Mme. TAIBI',icon:'fa-microchip',color:'from-violet-600 to-purple-800'},
-  
+  {id:'edp',code:'EDP',nameAr:'إلكترونيات القدرة',nameFr:'Électronique de puissance',teacher:'Mme. TAIBI',icon:'fa-microchip',color:'from-violet-600 to-purple-800'}
 ];
 
 /* ============================================================
    الملفات  —  لإضافة ملف جديد: انسخ سطراً وضعه في أعلى القائمة
-   moduleId: pee | se | tt | mat | sa | schema | cm | me | ep | edp
+   moduleId: pee | se | tt | mat | sa | schema | cm | me | edp
    category: cours | td | tp
+   لإضافة رابط موقع (وليس PDF): أضف type:'link', قبل url
    ============================================================ */
 const FILES = [
+  {moduleId:'edp',category:'td',title:'محاكي دوائر إلكترونيات القدرة - TD3 & TD4',type:'link',url:'https://sasu556.github.io/EDp_fich_3_4_simulation/',author:'الأستاذ',date:'2026-12-10'},
   {moduleId:'edp',category:'td',title:'TD 04 EDP',url:'https://drive.google.com/file/d/1_fcmESzvLeXBb-MFX1YeGh7aD-D5xazY/view?usp=sharing',author:'الأستاذ',date:'2026-12-02'},
   {moduleId:'sa',category:'cours',title:'Cours SA general',url:'https://drive.google.com/file/d/1IQ3hfJN-M8ExkbpNXG7S7mpaac9b_pBR/view?usp=drive_link',author:'الأستاذ',date:'2026-12-02'},
   {moduleId:'sa',category:'td',title:'TD 04 SA',url:'https://drive.google.com/file/d/1DEjR0-evpfdmGJI6M5e-eqHNKtZslsAn/view?usp=sharing',author:'الأستاذ',date:'2026-12-02'},
   {moduleId:'me',category:'tp',title:'TP Transformateur CC',url:'https://drive.google.com/file/d/1zxtrie7Ri6NmLSRWLaytRPqTCgNi791g/view?usp=sharing',author:'الأستاذ',date:'2026-12-02'},
   {moduleId:'me',category:'tp',title:'TP Transformateur en charge',url:'https://drive.google.com/file/d/1Jilfsg84lf1HpCuu4_pjOvdP9ZILrZeE/view?usp=sharing',author:'الأستاذ',date:'2026-12-02'},
-  {moduleId:'edp',category:'tp',title:'TP 03 EDP',url:'https://docs.google.com/document/d/1AeOmfN2UElmB52BUTmG3UJr9xiIDASkf/edit?usp=drive_link&ouid=110259720724184413059&rtpof=true&sd=true',author:'الأستاذ',date:'2026-11-23'},
-  {moduleId:'me',category:'tp',title:'TP 04 ME - Moteur à CC série',url:'https://docs.google.com/document/d/1FbSfNijzVFfZ64WZbeSn3BTt97a_sRn4/edit?usp=drive_link&ouid=110259720724184413059&rtpof=true&sd=true',author:'الأستاذ',date:'2026-11-23'},
+  {moduleId:'edp',category:'tp',title:'TP 03 EDP',url:'https://docs.google.com/document/d/1AeOmfN2UElmB52BUTmG3UJr9xiIDASkf/edit?usp=drive_link',author:'الأستاذ',date:'2026-11-23'},
+  {moduleId:'me',category:'tp',title:'TP 04 ME - Moteur à CC série',url:'https://docs.google.com/document/d/1FbSfNijzVFfZ64WZbeSn3BTt97a_sRn4/edit?usp=drive_link',author:'الأستاذ',date:'2026-11-23'},
   {moduleId:'sa',category:'td',title:'TD 03 SA',url:'https://drive.google.com/file/d/1yjVNKar7UC2bG_PGacA5mFBKIV52pzAF/view?usp=drive_link',author:'الأستاذ',date:'2026-11-23'},
-  {moduleId:'edp',category:'tp',title:'TP 02 EDP',url:'https://docs.google.com/document/d/17PvgaCdryj3qq6ltPSEhlHpXzQA_5T58/edit?usp=drive_link&ouid=110259720724184413059&rtpof=true&sd=true',author:'الأستاذ',date:'2026-11-23'},
-  {moduleId:'edp',category:'td',title:'TD 02 EDP',url:'https://docs.google.com/document/d/1Fv-ysmhXfea3A0McZzT_Z1r3M60i_sCN/edit?usp=drive_link&ouid=110259720724184413059&rtpof=true&sd=true',author:'الأستاذ',date:'2026-11-23'},
-  {moduleId:'edp',category:'td',title:'TD 03 EDP',url:'https://docs.google.com/document/d/1CAuvqZhTT6nvEKwdkEZvy0y3wgT2izx6/edit?usp=drive_link&ouid=110259720724184413059&rtpof=true&sd=true',author:'الأستاذ',date:'2026-11-23'},
+  {moduleId:'edp',category:'tp',title:'TP 02 EDP',url:'https://docs.google.com/document/d/17PvgaCdryj3qq6ltPSEhlHpXzQA_5T58/edit?usp=drive_link',author:'الأستاذ',date:'2026-11-23'},
+  {moduleId:'edp',category:'td',title:'TD 02 EDP',url:'https://docs.google.com/document/d/1Fv-ysmhXfea3A0McZzT_Z1r3M60i_sCN/edit?usp=drive_link',author:'الأستاذ',date:'2026-11-23'},
+  {moduleId:'edp',category:'td',title:'TD 03 EDP',url:'https://docs.google.com/document/d/1CAuvqZhTT6nvEKwdkEZvy0y3wgT2izx6/edit?usp=drive_link',author:'الأستاذ',date:'2026-11-23'},
   {moduleId:'sa',category:'tp',title:'TP 01 SA',url:'https://drive.google.com/file/d/1ycyEtLAVu2ZNFTqHt9rI7FPNWfLHM1AD/view?usp=drivesdk',author:'الأستاذ',date:'2026-10-31'},
   {moduleId:'sa',category:'tp',title:'TP 02 SA',url:'https://drive.google.com/file/d/1SVDssKnOQLdlicUkwgfXBepxQHOAR23A/view?usp=drivesdk',author:'الأستاذ',date:'2026-10-31'},
   {moduleId:'tt',category:'cours',title:'Cour 4',url:'https://drive.google.com/file/d/1xHqtwPB2fAFvc7IakSufrLCRyiklMtPy/view?usp=drivesdk',author:'الأستاذ',date:'2026-10-31'},
@@ -151,16 +152,9 @@ const FILES = [
   {moduleId:'tt',category:'td',title:'TD 01 TT',url:'https://drive.google.com/file/d/1H4rYThO4BiQL3qS8oor69yWPhxcoF3Y3/view?usp=drivesdk',author:'A IMPRIMER',date:'2026-10-31'},
   {moduleId:'sa',category:'td',title:'TD 02 SA',url:'https://drive.google.com/file/d/1xieMjM7osDI6BsnBGnftzgORWsO-rnfM/view?usp=drivesdk',author:'الأستاذ',date:'2026-10-31'},
   {moduleId:'sa',category:'td',title:'TD 01 SA',url:'https://drive.google.com/file/d/1yUXZqOM21wvx3VccHLEVoFvM6oqCxeAg/view?usp=drivesdk',author:'الأستاذ',date:'2026-10-31'},
-  {moduleId:'tt',category:'td',title:'TD 03 TT',url:'https://drive.google.com/file/d/1O9n1yUrhI2km4OV0R8CeTxrSBoxzdkcc/view',author:'A IMPRIMER',date:'2026-11-6'},
+  {moduleId:'tt',category:'td',title:'TD 03 TT',url:'https://drive.google.com/file/d/1O9n1yUrhI2km4OV0R8CeTxrSBoxzdkcc/view',author:'A IMPRIMER',date:'2026-11-06'},
   {moduleId:'edp',category:'td',title:'TD 01 EDP',url:'https://drive.google.com/file/d/1-mI8MSdpISqtXa5bQiq0Es_l5lldm7Js/view?usp=sharing',author:'الأستاذ',date:'2026-11-10'},
   {moduleId:'tt',category:'cours',title:'Cour partie 5',url:'https://drive.google.com/file/d/10QZMxJ1njRJH8OZWW_jYvpqlIOAqp8uD/view?usp=sharing',author:'الأستاذ',date:'2026-11-10'}
-
-
-
-
-
-
-  
 ];
 
 /* ============================================================ */
@@ -272,22 +266,24 @@ function renderFiles() {
   box.innerHTML = '';
   list.forEach(f => {
     const d = parseDriveLink(f.url);
+    const isLink = f.type === 'link';
     const card = document.createElement('div');
     card.className = 'aspect-square bg-white dark:bg-slate-800 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-700/80 shadow-sm hover:shadow-md transition-all overflow-hidden';
     card.innerHTML = `
       <div class="flex flex-col justify-between h-full">
-        <div class="w-10 h-10 rounded-xl bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center text-lg"><i class="fa-solid fa-file-pdf"></i></div>
+        ${isLink ? '<div class="w-10 h-10 rounded-xl bg-sky-100 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center text-lg"><i class="fa-solid fa-globe"></i></div>' : '<div class="w-10 h-10 rounded-xl bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center text-lg"><i class="fa-solid fa-file-pdf"></i></div>'}
         <div class="min-h-0">
           <h4 class="text-[13px] sm:text-sm font-bold leading-snug line-clamp-3" dir="auto">${esc(f.title)}</h4>
           <div class="text-[10px] text-slate-400 mt-1 truncate"><i class="fa-regular fa-calendar ml-1"></i>${esc(f.date || '')}</div>
           <div class="text-[10px] text-slate-400 truncate"><i class="fa-solid fa-user-pen ml-1"></i>${esc(f.author || 'الأستاذ')}</div>
         </div>
         <div class="flex items-center gap-1.5">
-          <button type="button" data-preview class="flex-1 py-1.5 rounded-lg bg-sky-50 dark:bg-sky-950/50 hover:bg-sky-100 text-sky-600 dark:text-sky-400 text-[11px] font-bold flex items-center justify-center gap-1"><i class="fa-solid fa-eye"></i><span>معاينة</span></button>
-          <a href="${esc(d.download)}" target="_blank" rel="noopener" title="تحميل" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold flex items-center justify-center"><i class="fa-solid fa-download"></i></a>
+          ${isLink ? `<a href="${esc(f.url)}" target="_blank" rel="noopener" class="flex-1 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold flex items-center justify-center gap-1.5"><i class="fa-solid fa-arrow-up-right-from-square"></i><span>فتح الموقع</span></a>` : `<button type="button" data-preview class="flex-1 py-1.5 rounded-lg bg-sky-50 dark:bg-sky-950/50 hover:bg-sky-100 text-sky-600 dark:text-sky-400 text-[11px] font-bold flex items-center justify-center gap-1"><i class="fa-solid fa-eye"></i><span>معاينة</span></button>
+          <a href="${esc(d.download)}" target="_blank" rel="noopener" title="تحميل" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold flex items-center justify-center"><i class="fa-solid fa-download"></i></a>`}
         </div>
       </div>`;
-    card.querySelector('[data-preview]').onclick = () => {
+    const pv = card.querySelector('[data-preview]');
+    if (pv) pv.onclick = () => {
       $('pdf-title').textContent = f.title;
       $('pdf-download').href = d.download;
       $('pdf-frame').src = d.preview;
